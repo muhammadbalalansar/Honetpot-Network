@@ -253,4 +253,4 @@ The authors are not responsible for misuse of this software.
 
 ## License
 
-AGPL 3.0
+AGPL 3.0     
