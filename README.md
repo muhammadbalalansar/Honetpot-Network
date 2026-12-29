@@ -165,7 +165,7 @@ hive keygen                      # Generate SSH host key
 
 All settings can be set via YAML config file or environment variables:
 
-| Variable | Default | Description |
+| Variable | Default | Description |   
 |----------|---------|-------------|
 | `HIVE_SENSOR_ID` | `hive-01` | Sensor identifier |
 | `HIVE_SSH_ENABLED` | `true` | Enable SSH honeypot |
