@@ -145,7 +145,7 @@ Hive detects 27 techniques across 8 tactics:
 | Discovery | T1082, T1083, T1046, T1018, T1049, T1016 |
 | Lateral Movement | T1021.004 |
 | Command and Control | T1105, T1071.001 |
-| Impact | T1496, T1485, T1489 |
+| Impact | T1496, T1485, T1489 |   
     
 Detection uses two strategies: single-event pattern matching (command → technique) and multi-event sliding windows (5+ auth attempts in 5 minutes → T1110 Brute Force, 3+ distinct services in 60 seconds → T1046 Network Service Discovery).
 
